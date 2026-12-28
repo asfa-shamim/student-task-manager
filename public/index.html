@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="small-heading">MY WORKSPACE</p>
+      <h1>Student Task Manager</h1>
+      <p class="subtitle">Keep your daily tasks organized.</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>Total Tasks</span>
+        <strong id="totalCount">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Pending</span>
+        <strong id="pendingCount">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Completed</span>
+        <strong id="completedCount">0</strong>
+      </div>
+    </section>
+
+    <section class="form-card">
+      <h2 id="formHeading">Add a New Task</h2>
+      <form id="taskForm">
+        <label for="title">Task title</label>
+        <input id="title" type="text" placeholder="e.g. Complete JavaScript assignment" required>
+
+        <label for="description">Description</label>
+        <textarea id="description" rows="3" placeholder="Write a short description..."></textarea>
+
+        <div class="form-buttons">
+          <button type="submit" id="saveButton">Add Task</button>
+          <button type="button" id="cancelButton" class="secondary hidden">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="tasks-section">
+      <div class="section-heading">
+        <h2>My Tasks</h2>
+        <button id="refreshButton" class="secondary">Refresh</button>
+      </div>
+      <div id="taskList" class="task-list">
+        <p class="empty-message">Loading tasks...</p>
+      </div>
+    </section>
+    <p id="message" class="message"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
